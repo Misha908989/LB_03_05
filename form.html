@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Форма замовлення — Базиліка Святого Миколая</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="header">
+  <div class="container">
+    <img class="logo" src="img/logo.png" alt="Логотип базиліки" title="Логотип" width="64" height="64">
+    <h1>Форма замовлення екскурсії</h1>
+    <a class="btn btn-gold" href="index.html">На головну</a>
+  </div>
+</header>
+<main class="form-page">
+  <form action="#" method="post">
+    <label for="fio">Прізвище та ім’я</label>
+    <input type="text" id="fio" name="fio" maxlength="60" required>
+    <label for="phone">Телефон</label>
+    <input type="tel" id="phone" name="phone" maxlength="20" required>
+    <label for="email">E-mail</label>
+    <input type="email" id="email" name="email">
+    <label for="tour">Екскурсія</label>
+    <select id="tour" name="tour">
+      <option value="basilica">Оглядова екскурсія базилікою</option>
+      <option value="amsterdam">Прогулянка історичним центром Амстердама</option>
+    </select>
+    <label for="comment">Побажання</label>
+    <textarea id="comment" name="comment" rows="5"></textarea>
+    <div class="form-buttons">
+      <input class="btn btn-dark" type="submit" value="Замовити">
+      <input class="btn btn-gold" type="reset" value="Скинути">
+    </div>
+  </form>
+</main>
+<footer id="footer">
+  <div class="container">
+    <div>
+      <p>Розробник сайту</p>
+      <p>студент групи К-329</p>
+      <p class="author">Захаревич Михайло Васильович</p>
+    </div>
+    <a class="btn btn-gold" href="index.html">На головну</a>
+  </div>
+</footer>
+</body>
+</html>

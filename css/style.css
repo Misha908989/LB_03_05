@@ -1,0 +1,280 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  line-height: 1.5;
+  color: #3B2A2A;
+  background-color: #FFFFFF;
+}
+
+img,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+h2 {
+  margin: 0 0 24px;
+  font-size: 36px;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  border: 0;
+  border-radius: 999px;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-gold {
+  background-color: #C9A24B;
+  color: #4A1520;
+}
+
+.btn-gold:hover {
+  background-color: #E0B85F;
+}
+
+.btn-dark {
+  background-color: #4A1520;
+  color: #FFFFFF;
+}
+
+.btn-dark:hover {
+  background-color: #6B1D2A;
+}
+
+#header {
+  background-color: #4A1520;
+  color: #FFFFFF;
+}
+
+#header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+
+#header .logo {
+  width: 64px;
+  height: 64px;
+}
+
+#header h1 {
+  margin: 0;
+  font-size: 28px;
+  text-align: center;
+}
+
+#adver {
+  padding: 60px 0;
+  background-color: #4A1520;
+  background-image: linear-gradient(rgba(74, 21, 32, 0.88), rgba(74, 21, 32, 0.88)), url("../img/gallery3.png");
+  background-position: center;
+  background-size: cover;
+  color: #FFFFFF;
+}
+
+#adver .videos {
+  display: flex;
+  gap: 20px;
+}
+
+#adver .video-card {
+  flex: 1;
+}
+
+#adver video {
+  width: 100%;
+  border-radius: 12px;
+  background-color: #000000;
+}
+
+#adver .caption {
+  margin: 8px 0 0;
+  font-size: 16px;
+  text-align: center;
+}
+
+#content {
+  padding: 60px 0;
+  background-color: #F6EFE3;
+}
+
+#content .cards {
+  display: flex;
+  gap: 30px;
+}
+
+#content .card {
+  flex: 1;
+  overflow: hidden;
+  border-radius: 16px;
+  background-color: #FFFFFF;
+  box-shadow: 0 4px 14px rgba(74, 21, 32, 0.15);
+}
+
+#content .card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+#content .card-body {
+  padding: 24px;
+  text-align: center;
+}
+
+#content .card h3 {
+  margin: 0 0 10px;
+  font-size: 26px;
+  color: #4A1520;
+}
+
+#content .card p {
+  margin: 0 0 20px;
+}
+
+#box1,
+#box2 {
+  padding: 70px 0;
+}
+
+#box1 {
+  background-color: #FFFFFF;
+}
+
+#box2 {
+  background-color: #EBD9C4;
+}
+
+.box-inner {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.box-inner img {
+  flex: 0 0 45%;
+  width: 45%;
+  height: 340px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.box-inner h2 {
+  text-align: left;
+  color: #4A1520;
+}
+
+.box-inner p {
+  margin: 0 0 16px;
+}
+
+/* Блок 6: підвал (id="footer") */
+#footer {
+  padding: 40px 0;
+  background-color: #4A1520;
+  color: #FFFFFF;
+}
+
+#footer .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+#footer p {
+  margin: 0 0 4px;
+}
+
+#footer .author {
+  font-weight: bold;
+  color: #C9A24B;
+}
+
+/* Сторінка форми */
+.form-page {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 50px 24px;
+}
+
+.form-page label {
+  display: block;
+  margin-top: 16px;
+  font-weight: bold;
+}
+
+.form-page input[type="text"],
+.form-page input[type="tel"],
+.form-page input[type="email"],
+.form-page select,
+.form-page textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #C9A24B;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 16px;
+}
+
+.form-page .form-buttons {
+  margin-top: 24px;
+}
+
+/* Адаптивність: екрани до 768px */
+@media (max-width: 768px) {
+  h2 {
+    font-size: 28px;
+  }
+
+  #header .container,
+  #footer .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #header h1 {
+    font-size: 22px;
+  }
+
+  #adver .videos,
+  #content .cards,
+  .box-inner {
+    flex-direction: column;
+  }
+
+  .box-inner img {
+    flex: none;
+    width: 100%;
+    height: 240px;
+  }
+
+  .box-inner h2 {
+    text-align: center;
+  }
+}
